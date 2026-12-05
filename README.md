@@ -124,7 +124,7 @@ What everyone at the table sees, rolls and remembers.
 
 ### [Tavern Games](https://github.com/Sephral/sephrals-tavern-games)
 
-**Nine games for the tavern table.** From nine men's morris to Mia, the bluffing game. Play against each other or the regulars of the inn, for play money if you like, and a break gets a game suggestion.
+**Games for the tavern table.** From nine men's morris to Mia and arm wrestling with your hero's strength. Play against each other or the regulars of the inn, watch from the audience, and open the tavern before the session.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-tavern-games) · [GitHub](https://github.com/Sephral/sephrals-tavern-games) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-tavern-games?label=release&color=c4500f" alt="Latest release" valign="middle">
 
@@ -137,7 +137,7 @@ What everyone at the table sees, rolls and remembers.
 
 ### [Campaign Album](https://github.com/Sephral/sephrals-campaign-album)
 
-**Photos of the big moments, exactly as your players saw them.** One page per session, with a slideshow for the end of the evening and a look back at the last session when the next one starts.
+**Photos of the big moments, exactly as your players saw them.** One page per session, with a slideshow for the end of the evening and a look back at the last session when the next one starts. Pick the best of the night and it leads the page.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-campaign-album) · [GitHub](https://github.com/Sephral/sephrals-campaign-album) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-campaign-album?label=release&color=c4500f" alt="Latest release" valign="middle">
 
@@ -161,7 +161,7 @@ What everyone at the table sees, rolls and remembers.
 
 ### [Roll Breakdown](https://github.com/Sephral/sephrals-roll-breakdown)
 
-**See where every number comes from.** One short line on the card names the main parts, rest the pointer on it for the whole story with the chance of success, and a click opens the dice, the modifiers and the reasons for advantage.
+**See where every number comes from.** One short line on the card shows what you choose, rest the pointer on it for the whole story with the chance of success and what would have changed the roll.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-roll-breakdown) · [GitHub](https://github.com/Sephral/sephrals-roll-breakdown) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-roll-breakdown?label=release&color=c4500f" alt="Latest release" valign="middle"><br>
 <sub>Extra details for D&amp;D 5e, Crucible, Pathfinder 2e, Starfinder 2e and Savage Worlds · works with MidiQOL and Ready Set Roll</sub>
@@ -266,7 +266,7 @@ Less clicking for the GM while the game goes on.
 
 ### [Roll Requests](https://github.com/Sephral/sephrals-roll-requests)
 
-**Ask the group for a roll with Alt+R.** Every roll is a button, and every result arrives on one live card. Plan checks for a scene and let a Region send them when a token walks in.
+**Ask the group for a roll with Alt+R.** Every roll is a button, and every result arrives on one live card. Plan checks for a scene, pit rolls against each other and apply save damage with one click.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-roll-requests) · [GitHub](https://github.com/Sephral/sephrals-roll-requests) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-roll-requests?label=release&color=c4500f" alt="Latest release" valign="middle"><br>
 <sub>Built in support for D&amp;D 5e, Pathfinder 2e, Savage Worlds and Crucible</sub>
@@ -278,7 +278,7 @@ Less clicking for the GM while the game goes on.
 
 ### [Saved Encounters](https://github.com/Sephral/sephrals-saved-encounters)
 
-**Save a group of monsters once and put it on any map in seconds.** A ghost preview follows the pointer, Q and E turn the formation.
+**Save a group of monsters once and put it on any map in seconds.** Save it from the token HUD, drag it onto the map, and see how hard it is for your party.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-saved-encounters) · [GitHub](https://github.com/Sephral/sephrals-saved-encounters) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-saved-encounters?label=release&color=c4500f" alt="Latest release" valign="middle">
 
@@ -291,7 +291,7 @@ Less clicking for the GM while the game goes on.
 
 ### [Map Knowledge](https://github.com/Sephral/sephrals-map-knowledge)
 
-**The party found the old map of the dungeon.** Mark those parts as known, check the result through a player's eyes first, and token vision keeps working.
+**The party found the old map of the dungeon.** Mark those parts as known, reveal a room right from the token HUD, check the result through a player's eyes first, and token vision keeps working.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-map-knowledge) · [GitHub](https://github.com/Sephral/sephrals-map-knowledge) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-map-knowledge?label=release&color=c4500f" alt="Latest release" valign="middle"><br>
 <sub>Foundry v14 only</sub>
@@ -316,7 +316,7 @@ Less clicking for the GM while the game goes on.
 
 ### [Token Tooltips](https://github.com/Sephral/sephrals-token-tooltips)
 
-**Rest the pointer on a token and see its health, armor, speed and conditions.** The GM decides for every value who sees it and how, down to the numbers that float up on a hit. Distance, elevation and cover too, and the combat tracker gets tooltips.
+**Rest the pointer on a token and see its health, armor, speed and conditions.** The GM decides for every value who sees it and how, down to the numbers that float up on a hit. Distance, cover and the chance to hit too, pinned tooltips stay open to compare, and Pathfinder 1e has its own preset.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-token-tooltips) · [GitHub](https://github.com/Sephral/sephrals-token-tooltips) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-token-tooltips?label=release&color=c4500f" alt="Latest release" valign="middle"><br>
 <sub>Presets for D&amp;D 5e, Pathfinder 2e, Savage Worlds and Crucible</sub>
@@ -342,7 +342,7 @@ Less clicking for the GM while the game goes on.
 
 ### [Roll Triggers](https://github.com/Sephral/sephrals-roll-triggers)
 
-**House rules for special rolls.** Natural 20s, fumbles, doubles. A trigger can post a message, roll on a table or run a macro. Start from a gallery of ready rules, and react to combat too.
+**House rules for special rolls.** Natural 20s, fumbles, doubles. A trigger can post a message, roll on a table or run a macro. Start from a gallery of ready rules that shows how often each would have fired last session, and react to combat too.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-roll-triggers) · [GitHub](https://github.com/Sephral/sephrals-roll-triggers) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-roll-triggers?label=release&color=c4500f" alt="Latest release" valign="middle"><br>
 <sub>Works with D&amp;D 5e 5.x and 6.x, MidiQOL and Ready Set Roll</sub>
@@ -410,7 +410,7 @@ Keep the world in order between sessions.
 
 ### [Image Paste & Drop](https://github.com/Sephral/sephrals-image-paste-drop)
 
-**Paste an image with Ctrl+V or drop it onto Foundry.** Then decide what it becomes: a scene, a tile, a token image, a chat post. The printed grid of a map is found for you, hexes too, and token pictures get a clean cut and a frame.
+**Paste an image with Ctrl+V or drop it onto Foundry.** Then decide what it becomes: a scene, a tile, a token image, a chat post. The printed grid of a map is found for you, hexes too, maps without one get fitting cell sizes, and sound files become ambient sounds.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-image-paste-drop) · [GitHub](https://github.com/Sephral/sephrals-image-paste-drop) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-image-paste-drop?label=release&color=c4500f" alt="Latest release" valign="middle">
 
@@ -421,7 +421,7 @@ Keep the world in order between sessions.
 
 ### [Content Backup & Restore](https://github.com/Sephral/sephrals-content-backup-restore)
 
-**Named backups for scenes, actors, items and more.** Restore a document from any backup or recover one that was deleted. When a fight begins, the state of the table is saved for you.
+**Named backups for scenes, actors, items and more.** Restore a document from any backup or recover one that was deleted. When a fight begins, the state of the table is saved for you, and deleted documents wait in a trash bin for a week.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-content-backup-restore) · [GitHub](https://github.com/Sephral/sephrals-content-backup-restore) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-content-backup-restore?label=release&color=c4500f" alt="Latest release" valign="middle">
 
@@ -434,7 +434,7 @@ Keep the world in order between sessions.
 
 ### [Module Loadouts](https://github.com/Sephral/sephrals-module-loadouts)
 
-**Save the active modules as a named loadout and switch with one click.** After the restart it checks that everything came up as planned.
+**Save the active modules as a named loadout and switch with one click.** After the restart it checks that everything came up as planned, and two loadouts can be compared side by side.
 
 [Foundry package](https://foundryvtt.com/packages/sephrals-module-loadouts) · [GitHub](https://github.com/Sephral/sephrals-module-loadouts) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-module-loadouts?label=release&color=c4500f" alt="Latest release" valign="middle">
 
