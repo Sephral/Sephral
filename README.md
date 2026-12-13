@@ -2,7 +2,7 @@
 
 I build modules for [Foundry Virtual Tabletop](https://foundryvtt.com). All 31 are free, and every one of them comes in English and German. For Foundry v13 and v14, with any game system unless a module says otherwise.
 
-You find them in Foundry's own module browser: search for **Sephral**. Nine are not in that search yet: Performance Doctor, Deep Tables, First Table, Instant Replay, Map Pins, Session Chronicle, Token Wardrobe, Translator and Update Guard, which install by their link right below.
+You find them in Foundry's own module browser: search for **Sephral**. Nine are not in that search yet: Performance Doctor, Deep Tables, First Table, Instant Replay, Map Pins, Session Chronicle, Token Wardrobe, Translator and Update Guard. They install by their link, [here is how](#install-by-link).
 
 **Jump to:** [Crucible and Ember](#made-for-crucible-and-ember) · [At the table](#at-the-table) · [Running the game](#running-the-game) · [Behind the scenes](#behind-the-scenes) · [Install by link](#install-by-link) · [Support](#support)
 
@@ -16,7 +16,7 @@ You find them in Foundry's own module browser: search for **Sephral**. Nine are 
 <tr>
 <td width="58%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-performance-doctor"><img src="media/spd.gif" width="464" alt="Performance Doctor names the cause of a slow game and offers the fix"></a>
+<a href="https://github.com/Sephral/sephrals-performance-doctor"><img src="media/spd.gif" width="100%" alt="Performance Doctor names the cause of a slow game and offers the fix"></a>
 
 </td>
 <td width="42%" valign="top">
@@ -48,7 +48,7 @@ https://github.com/Sephral/sephrals-performance-doctor/releases/latest/download/
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-crucible-sheet-quickbar"><img src="media/scsq.gif" width="395" alt="Crucible Sheet &amp; Quickbar in action"></a>
+<a href="https://github.com/Sephral/sephrals-crucible-sheet-quickbar"><img src="media/scsq.gif" width="100%" alt="Crucible Sheet &amp; Quickbar in action"></a>
 
 ### [Crucible Sheet & Quickbar](https://github.com/Sephral/sephrals-crucible-sheet-quickbar)
 
@@ -60,7 +60,7 @@ https://github.com/Sephral/sephrals-performance-doctor/releases/latest/download/
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-crucible-combat-pulse"><img src="media/sccp.gif" width="395" alt="Crucible Combat Pulse in action"></a>
+<a href="https://github.com/Sephral/sephrals-crucible-combat-pulse"><img src="media/sccp.gif" width="100%" alt="Crucible Combat Pulse in action"></a>
 
 ### [Crucible Combat Pulse](https://github.com/Sephral/sephrals-crucible-combat-pulse)
 
@@ -74,7 +74,7 @@ https://github.com/Sephral/sephrals-performance-doctor/releases/latest/download/
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-vista-portrait-switcher"><img src="media/svps.gif" width="395" alt="Vista Portrait Switcher in action"></a>
+<a href="https://github.com/Sephral/sephrals-vista-portrait-switcher"><img src="media/svps.gif" width="100%" alt="Vista Portrait Switcher in action"></a>
 
 ### [Vista Portrait Switcher](https://github.com/Sephral/sephrals-vista-portrait-switcher)
 
@@ -86,7 +86,7 @@ https://github.com/Sephral/sephrals-performance-doctor/releases/latest/download/
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-lunar-almanac"><img src="media/sla.gif" width="395" alt="Lunar Almanac in action"></a>
+<a href="https://github.com/Sephral/sephrals-lunar-almanac"><img src="media/sla.gif" width="100%" alt="Lunar Almanac in action"></a>
 
 ### [Lunar Almanac](https://github.com/Sephral/sephrals-lunar-almanac)
 
@@ -109,7 +109,7 @@ What everyone at the table sees, rolls and remembers.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-swift-dice"><img src="media/ssd.gif" width="395" alt="Swift Dice in action"></a>
+<a href="https://github.com/Sephral/sephrals-swift-dice"><img src="media/ssd.gif" width="100%" alt="Swift Dice in action"></a>
 
 ### [Swift Dice](https://github.com/Sephral/sephrals-swift-dice)
 
@@ -120,7 +120,7 @@ What everyone at the table sees, rolls and remembers.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-tavern-games"><img src="media/stg.gif" width="395" alt="Tavern Games in action"></a>
+<a href="https://github.com/Sephral/sephrals-tavern-games"><img src="media/stg.gif" width="100%" alt="Tavern Games in action"></a>
 
 ### [Tavern Games](https://github.com/Sephral/sephrals-tavern-games)
 
@@ -133,7 +133,7 @@ What everyone at the table sees, rolls and remembers.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-campaign-album"><img src="media/sca.gif" width="395" alt="Campaign Album in action"></a>
+<a href="https://github.com/Sephral/sephrals-campaign-album"><img src="media/sca.gif" width="100%" alt="Campaign Album in action"></a>
 
 ### [Campaign Album](https://github.com/Sephral/sephrals-campaign-album)
 
@@ -144,7 +144,7 @@ What everyone at the table sees, rolls and remembers.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-table-compass"><img src="media/stc.gif" width="395" alt="Table Compass in action"></a>
+<a href="https://github.com/Sephral/sephrals-table-compass"><img src="media/stc.gif" width="100%" alt="Table Compass in action"></a>
 
 ### [Table Compass](https://github.com/Sephral/sephrals-table-compass)
 
@@ -157,7 +157,7 @@ What everyone at the table sees, rolls and remembers.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-roll-breakdown"><img src="media/srb.gif" width="395" alt="Roll Breakdown in action"></a>
+<a href="https://github.com/Sephral/sephrals-roll-breakdown"><img src="media/srb.gif" width="100%" alt="Roll Breakdown in action"></a>
 
 ### [Roll Breakdown](https://github.com/Sephral/sephrals-roll-breakdown)
 
@@ -169,7 +169,7 @@ What everyone at the table sees, rolls and remembers.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-combat-log-stats"><img src="media/scls.gif" width="395" alt="Combat Log &amp; Stats in action"></a>
+<a href="https://github.com/Sephral/sephrals-combat-log-stats"><img src="media/scls.gif" width="100%" alt="Combat Log &amp; Stats in action"></a>
 
 ### [Combat Log & Stats](https://github.com/Sephral/sephrals-combat-log-stats)
 
@@ -183,7 +183,7 @@ What everyone at the table sees, rolls and remembers.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-token-wardrobe"><img src="media/stw.gif" width="395" alt="Token Wardrobe in action"></a>
+<a href="https://github.com/Sephral/sephrals-token-wardrobe"><img src="media/stw.gif" width="100%" alt="Token Wardrobe in action"></a>
 
 ### [Token Wardrobe](https://github.com/Sephral/sephrals-token-wardrobe)
 
@@ -191,16 +191,12 @@ What everyone at the table sees, rolls and remembers.
 
 [GitHub](https://github.com/Sephral/sephrals-token-wardrobe) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-token-wardrobe?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-token-wardrobe/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-map-pins"><img src="media/smp.gif" width="395" alt="Map Pins in action"></a>
+<a href="https://github.com/Sephral/sephrals-map-pins"><img src="media/smp.gif" width="100%" alt="Map Pins in action"></a>
 
 ### [Map Pins](https://github.com/Sephral/sephrals-map-pins)
 
@@ -208,18 +204,14 @@ https://github.com/Sephral/sephrals-token-wardrobe/releases/latest/download/modu
 
 [GitHub](https://github.com/Sephral/sephrals-map-pins) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-map-pins?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-map-pins/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-instant-replay"><img src="media/sir.gif" width="395" alt="Instant Replay in action"></a>
+<a href="https://github.com/Sephral/sephrals-instant-replay"><img src="media/sir.gif" width="100%" alt="Instant Replay in action"></a>
 
 ### [Instant Replay](https://github.com/Sephral/sephrals-instant-replay)
 
@@ -227,16 +219,12 @@ https://github.com/Sephral/sephrals-map-pins/releases/latest/download/module.jso
 
 [GitHub](https://github.com/Sephral/sephrals-instant-replay) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-instant-replay?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-instant-replay/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-session-chronicle"><img src="media/ssc.gif" width="395" alt="Session Chronicle in action"></a>
+<a href="https://github.com/Sephral/sephrals-session-chronicle"><img src="media/ssc.gif" width="100%" alt="Session Chronicle in action"></a>
 
 ### [Session Chronicle](https://github.com/Sephral/sephrals-session-chronicle)
 
@@ -244,11 +232,7 @@ https://github.com/Sephral/sephrals-instant-replay/releases/latest/download/modu
 
 [GitHub](https://github.com/Sephral/sephrals-session-chronicle) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-session-chronicle?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-session-chronicle/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 </tr>
@@ -262,7 +246,7 @@ Less clicking for the GM while the game goes on.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-roll-requests"><img src="media/srr.gif" width="395" alt="Roll Requests in action"></a>
+<a href="https://github.com/Sephral/sephrals-roll-requests"><img src="media/srr.gif" width="100%" alt="Roll Requests in action"></a>
 
 ### [Roll Requests](https://github.com/Sephral/sephrals-roll-requests)
 
@@ -274,7 +258,7 @@ Less clicking for the GM while the game goes on.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-saved-encounters"><img src="media/sse.gif" width="395" alt="Saved Encounters in action"></a>
+<a href="https://github.com/Sephral/sephrals-saved-encounters"><img src="media/sse.gif" width="100%" alt="Saved Encounters in action"></a>
 
 ### [Saved Encounters](https://github.com/Sephral/sephrals-saved-encounters)
 
@@ -287,7 +271,7 @@ Less clicking for the GM while the game goes on.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-map-knowledge"><img src="media/smk.gif" width="395" alt="Map Knowledge in action"></a>
+<a href="https://github.com/Sephral/sephrals-map-knowledge"><img src="media/smk.gif" width="100%" alt="Map Knowledge in action"></a>
 
 ### [Map Knowledge](https://github.com/Sephral/sephrals-map-knowledge)
 
@@ -299,7 +283,7 @@ Less clicking for the GM while the game goes on.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-handout-lens"><img src="media/shl.gif" width="395" alt="Handout Lens in action"></a>
+<a href="https://github.com/Sephral/sephrals-handout-lens"><img src="media/shl.gif" width="100%" alt="Handout Lens in action"></a>
 
 ### [Handout Lens](https://github.com/Sephral/sephrals-handout-lens)
 
@@ -312,7 +296,7 @@ Less clicking for the GM while the game goes on.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-token-tooltips"><img src="media/stt.gif" width="395" alt="Token Tooltips in action"></a>
+<a href="https://github.com/Sephral/sephrals-token-tooltips"><img src="media/stt.gif" width="100%" alt="Token Tooltips in action"></a>
 
 ### [Token Tooltips](https://github.com/Sephral/sephrals-token-tooltips)
 
@@ -324,7 +308,7 @@ Less clicking for the GM while the game goes on.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-loot-ledger"><img src="media/sll.gif" width="395" alt="Loot Ledger in action"></a>
+<a href="https://github.com/Sephral/sephrals-loot-ledger"><img src="media/sll.gif" width="100%" alt="Loot Ledger in action"></a>
 
 ### [Loot Ledger](https://github.com/Sephral/sephrals-loot-ledger)
 
@@ -338,7 +322,7 @@ Less clicking for the GM while the game goes on.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-roll-triggers"><img src="media/srt.gif" width="395" alt="Roll Triggers in action"></a>
+<a href="https://github.com/Sephral/sephrals-roll-triggers"><img src="media/srt.gif" width="100%" alt="Roll Triggers in action"></a>
 
 ### [Roll Triggers](https://github.com/Sephral/sephrals-roll-triggers)
 
@@ -350,7 +334,7 @@ Less clicking for the GM while the game goes on.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-player-notes"><img src="media/spn.gif" width="395" alt="Player Notes in action"></a>
+<a href="https://github.com/Sephral/sephrals-player-notes"><img src="media/spn.gif" width="100%" alt="Player Notes in action"></a>
 
 ### [Player Notes](https://github.com/Sephral/sephrals-player-notes)
 
@@ -363,7 +347,7 @@ Less clicking for the GM while the game goes on.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-deep-tables"><img src="media/sdt.gif" width="395" alt="Deep Tables in action"></a>
+<a href="https://github.com/Sephral/sephrals-deep-tables"><img src="media/sdt.gif" width="100%" alt="Deep Tables in action"></a>
 
 ### [Deep Tables](https://github.com/Sephral/sephrals-deep-tables)
 
@@ -371,16 +355,12 @@ Less clicking for the GM while the game goes on.
 
 [GitHub](https://github.com/Sephral/sephrals-deep-tables) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-deep-tables?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-deep-tables/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-first-table"><img src="media/sft.gif" width="395" alt="First Table in action"></a>
+<a href="https://github.com/Sephral/sephrals-first-table"><img src="media/sft.gif" width="100%" alt="First Table in action"></a>
 
 ### [First Table](https://github.com/Sephral/sephrals-first-table)
 
@@ -388,11 +368,7 @@ https://github.com/Sephral/sephrals-deep-tables/releases/latest/download/module.
 
 [GitHub](https://github.com/Sephral/sephrals-first-table) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-first-table?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-first-table/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 </tr>
@@ -406,7 +382,7 @@ Keep the world in order between sessions.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-image-paste-drop"><img src="media/sipd.gif" width="395" alt="Image Paste &amp; Drop in action"></a>
+<a href="https://github.com/Sephral/sephrals-image-paste-drop"><img src="media/sipd.gif" width="100%" alt="Image Paste &amp; Drop in action"></a>
 
 ### [Image Paste & Drop](https://github.com/Sephral/sephrals-image-paste-drop)
 
@@ -417,7 +393,7 @@ Keep the world in order between sessions.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-content-backup-restore"><img src="media/scbr.gif" width="395" alt="Content Backup &amp; Restore in action"></a>
+<a href="https://github.com/Sephral/sephrals-content-backup-restore"><img src="media/scbr.gif" width="100%" alt="Content Backup &amp; Restore in action"></a>
 
 ### [Content Backup & Restore](https://github.com/Sephral/sephrals-content-backup-restore)
 
@@ -430,7 +406,7 @@ Keep the world in order between sessions.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-module-loadouts"><img src="media/sml.gif" width="395" alt="Module Loadouts in action"></a>
+<a href="https://github.com/Sephral/sephrals-module-loadouts"><img src="media/sml.gif" width="100%" alt="Module Loadouts in action"></a>
 
 ### [Module Loadouts](https://github.com/Sephral/sephrals-module-loadouts)
 
@@ -441,7 +417,7 @@ Keep the world in order between sessions.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-file-commander"><img src="media/sfc.gif" width="395" alt="File Commander in action"></a>
+<a href="https://github.com/Sephral/sephrals-file-commander"><img src="media/sfc.gif" width="100%" alt="File Commander in action"></a>
 
 ### [File Commander](https://github.com/Sephral/sephrals-file-commander)
 
@@ -454,7 +430,7 @@ Keep the world in order between sessions.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-update-guard"><img src="media/sug.gif" width="395" alt="Update Guard in action"></a>
+<a href="https://github.com/Sephral/sephrals-update-guard"><img src="media/sug.gif" width="100%" alt="Update Guard in action"></a>
 
 ### [Update Guard](https://github.com/Sephral/sephrals-update-guard)
 
@@ -462,16 +438,12 @@ Keep the world in order between sessions.
 
 [GitHub](https://github.com/Sephral/sephrals-update-guard) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-update-guard?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-update-guard/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Sephral/sephrals-translator"><img src="media/stl.gif" width="395" alt="Translator in action"></a>
+<a href="https://github.com/Sephral/sephrals-translator"><img src="media/stl.gif" width="100%" alt="Translator in action"></a>
 
 ### [Translator](https://github.com/Sephral/sephrals-translator)
 
@@ -479,11 +451,7 @@ https://github.com/Sephral/sephrals-update-guard/releases/latest/download/module
 
 [GitHub](https://github.com/Sephral/sephrals-translator) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-translator?label=release&color=c4500f" alt="Latest release" valign="middle">
 
-Not in Foundry's module search yet, [here is how](#install-by-link):
-
-```text
-https://github.com/Sephral/sephrals-translator/releases/latest/download/module.json
-```
+Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 </tr>
@@ -506,11 +474,67 @@ On The Forge open the Bazaar, click **Install From Manifest** and paste the link
 </td>
 <td width="50%" valign="top">
 
-<img src="media/install.gif" width="395" alt="Installing a module by its link in Foundry's setup screen">
+<img src="media/install.gif" width="100%" alt="Installing a module by its link in Foundry's setup screen">
 
 </td>
 </tr>
 </table>
+
+The links of the modules that are not in Foundry's module search yet:
+
+**[Performance Doctor](https://github.com/Sephral/sephrals-performance-doctor)**
+
+```text
+https://github.com/Sephral/sephrals-performance-doctor/releases/latest/download/module.json
+```
+
+**[Deep Tables](https://github.com/Sephral/sephrals-deep-tables)**
+
+```text
+https://github.com/Sephral/sephrals-deep-tables/releases/latest/download/module.json
+```
+
+**[First Table](https://github.com/Sephral/sephrals-first-table)**
+
+```text
+https://github.com/Sephral/sephrals-first-table/releases/latest/download/module.json
+```
+
+**[Instant Replay](https://github.com/Sephral/sephrals-instant-replay)**
+
+```text
+https://github.com/Sephral/sephrals-instant-replay/releases/latest/download/module.json
+```
+
+**[Map Pins](https://github.com/Sephral/sephrals-map-pins)**
+
+```text
+https://github.com/Sephral/sephrals-map-pins/releases/latest/download/module.json
+```
+
+**[Session Chronicle](https://github.com/Sephral/sephrals-session-chronicle)**
+
+```text
+https://github.com/Sephral/sephrals-session-chronicle/releases/latest/download/module.json
+```
+
+**[Token Wardrobe](https://github.com/Sephral/sephrals-token-wardrobe)**
+
+```text
+https://github.com/Sephral/sephrals-token-wardrobe/releases/latest/download/module.json
+```
+
+**[Translator](https://github.com/Sephral/sephrals-translator)**
+
+```text
+https://github.com/Sephral/sephrals-translator/releases/latest/download/module.json
+```
+
+**[Update Guard](https://github.com/Sephral/sephrals-update-guard)**
+
+```text
+https://github.com/Sephral/sephrals-update-guard/releases/latest/download/module.json
+```
 
 ## Support
 
