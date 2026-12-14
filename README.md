@@ -2,7 +2,7 @@
 
 I build modules for [Foundry Virtual Tabletop](https://foundryvtt.com). All 31 are free, and every one of them comes in English and German. For Foundry v13 and v14, with any game system unless a module says otherwise.
 
-You find them in Foundry's own module browser: search for **Sephral**. Nine are not in that search yet: Performance Doctor, Deep Tables, First Table, Instant Replay, Map Pins, Session Chronicle, Token Wardrobe, Translator and Update Guard. They install by their link, [here is how](#install-by-link).
+You find them in Foundry's own module browser: search for **Sephral**. Five are not in that search yet: Performance Doctor, First Table, Instant Replay, Session Chronicle and Translator. They install by their link, [here is how](#install-by-link).
 
 **Jump to:** [Crucible and Ember](#made-for-crucible-and-ember) · [At the table](#at-the-table) · [Running the game](#running-the-game) · [Behind the scenes](#behind-the-scenes) · [Install by link](#install-by-link) · [Support](#support)
 
@@ -189,9 +189,7 @@ What everyone at the table sees, rolls and remembers.
 
 **A wardrobe for every character.** One click on the sheet or the token puts a look on, and portrait and token change together. A conversation stage brings the portraits big onto every screen.
 
-[GitHub](https://github.com/Sephral/sephrals-token-wardrobe) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-token-wardrobe?label=release&color=c4500f" alt="Latest release" valign="middle">
-
-Not in Foundry's module search yet, [install it by link](#install-by-link).
+[Foundry package](https://foundryvtt.com/packages/sephrals-token-wardrobe) · [GitHub](https://github.com/Sephral/sephrals-token-wardrobe) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-token-wardrobe?label=release&color=c4500f" alt="Latest release" valign="middle">
 
 </td>
 <td width="50%" valign="top">
@@ -202,9 +200,7 @@ Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 **Pins on a big map you can finally read.** Labels that stay visible, numbers, categories, rumors told bit by bit, a ring on the pin where the party is now, and a preview of the linked scene.
 
-[GitHub](https://github.com/Sephral/sephrals-map-pins) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-map-pins?label=release&color=c4500f" alt="Latest release" valign="middle">
-
-Not in Foundry's module search yet, [install it by link](#install-by-link).
+[Foundry package](https://foundryvtt.com/packages/sephrals-map-pins) · [GitHub](https://github.com/Sephral/sephrals-map-pins) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-map-pins?label=release&color=c4500f" alt="Latest release" valign="middle">
 
 </td>
 </tr>
@@ -353,9 +349,7 @@ Less clicking for the GM while the game goes on.
 
 **Roll tables that do the whole job in one go.** Tables inside tables, quantities like 2d4+1, one clear card, a library of ready tables, results that act, and a click gives the result to a character.
 
-[GitHub](https://github.com/Sephral/sephrals-deep-tables) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-deep-tables?label=release&color=c4500f" alt="Latest release" valign="middle">
-
-Not in Foundry's module search yet, [install it by link](#install-by-link).
+[Foundry package](https://foundryvtt.com/packages/sephrals-deep-tables) · [GitHub](https://github.com/Sephral/sephrals-deep-tables) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-deep-tables?label=release&color=c4500f" alt="Latest release" valign="middle">
 
 </td>
 <td width="50%" valign="top">
@@ -436,9 +430,7 @@ Keep the world in order between sessions.
 
 **Is my world still working after the update?** A test run names the module that broke, a search finds the one that breaks without an error, the way back is always shown, and a check before game night says if you are ready.
 
-[GitHub](https://github.com/Sephral/sephrals-update-guard) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-update-guard?label=release&color=c4500f" alt="Latest release" valign="middle">
-
-Not in Foundry's module search yet, [install it by link](#install-by-link).
+[Foundry package](https://foundryvtt.com/packages/sephrals-update-guard) · [GitHub](https://github.com/Sephral/sephrals-update-guard) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-update-guard?label=release&color=c4500f" alt="Latest release" valign="middle">
 
 </td>
 <td width="50%" valign="top">
@@ -488,12 +480,6 @@ The links of the modules that are not in Foundry's module search yet:
 https://github.com/Sephral/sephrals-performance-doctor/releases/latest/download/module.json
 ```
 
-**[Deep Tables](https://github.com/Sephral/sephrals-deep-tables)**
-
-```text
-https://github.com/Sephral/sephrals-deep-tables/releases/latest/download/module.json
-```
-
 **[First Table](https://github.com/Sephral/sephrals-first-table)**
 
 ```text
@@ -506,34 +492,16 @@ https://github.com/Sephral/sephrals-first-table/releases/latest/download/module.
 https://github.com/Sephral/sephrals-instant-replay/releases/latest/download/module.json
 ```
 
-**[Map Pins](https://github.com/Sephral/sephrals-map-pins)**
-
-```text
-https://github.com/Sephral/sephrals-map-pins/releases/latest/download/module.json
-```
-
 **[Session Chronicle](https://github.com/Sephral/sephrals-session-chronicle)**
 
 ```text
 https://github.com/Sephral/sephrals-session-chronicle/releases/latest/download/module.json
 ```
 
-**[Token Wardrobe](https://github.com/Sephral/sephrals-token-wardrobe)**
-
-```text
-https://github.com/Sephral/sephrals-token-wardrobe/releases/latest/download/module.json
-```
-
 **[Translator](https://github.com/Sephral/sephrals-translator)**
 
 ```text
 https://github.com/Sephral/sephrals-translator/releases/latest/download/module.json
-```
-
-**[Update Guard](https://github.com/Sephral/sephrals-update-guard)**
-
-```text
-https://github.com/Sephral/sephrals-update-guard/releases/latest/download/module.json
 ```
 
 ## Support
