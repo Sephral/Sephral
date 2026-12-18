@@ -1,8 +1,8 @@
 ## Hi, I'm Sephral
 
-I build modules for [Foundry Virtual Tabletop](https://foundryvtt.com). All 31 are free, and every one of them comes in English and German. For Foundry v13 and v14, with any game system unless a module says otherwise.
+I build modules for [Foundry Virtual Tabletop](https://foundryvtt.com). All 32 are free, and every one of them comes in English and German. For Foundry v13 and v14, with any game system unless a module says otherwise.
 
-You find them in Foundry's own module browser: search for **Sephral**. Five are not in that search yet: Performance Doctor, First Table, Instant Replay, Session Chronicle and Translator. They install by their link, [here is how](#install-by-link).
+You find them in Foundry's own module browser: search for **Sephral**. Six are not in that search yet: Performance Doctor, First Table, Instant Replay, Session Chronicle, Translator and Party Beacon. They install by their link, [here is how](#install-by-link).
 
 **Jump to:** [Crucible and Ember](#made-for-crucible-and-ember) · [At the table](#at-the-table) · [Running the game](#running-the-game) · [Behind the scenes](#behind-the-scenes) · [Install by link](#install-by-link) · [Support](#support)
 
@@ -366,6 +366,22 @@ Not in Foundry's module search yet, [install it by link](#install-by-link).
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Sephral/sephrals-party-beacon"><img src="media/spb.gif" width="100%" alt="Party Beacon in action"></a>
+
+### [Party Beacon](https://github.com/Sephral/sephrals-party-beacon)
+
+**Put your party on the map and open the whole group with a double click.** Drag the beacon along the road. Every member shows hit points, mana and conditions for your game system, with notes like a quest log, the group inventory and the treasury.
+
+[GitHub](https://github.com/Sephral/sephrals-party-beacon) · <img src="https://img.shields.io/github/v/release/Sephral/sephrals-party-beacon?label=release&color=c4500f" alt="Latest release" valign="middle">
+
+Not in Foundry's module search yet, [install it by link](#install-by-link).
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ## Behind the scenes
@@ -502,6 +518,12 @@ https://github.com/Sephral/sephrals-session-chronicle/releases/latest/download/m
 
 ```text
 https://github.com/Sephral/sephrals-translator/releases/latest/download/module.json
+```
+
+**[Party Beacon](https://github.com/Sephral/sephrals-party-beacon)**
+
+```text
+https://github.com/Sephral/sephrals-party-beacon/releases/latest/download/module.json
 ```
 
 ## Support
